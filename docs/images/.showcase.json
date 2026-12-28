@@ -1,12 +1,12 @@
 {
- "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
  "evidence": {
-  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
   "inputs": {
    "description": "Read summary-only public release notes and feed links for the ClawExplorer.ai events directory.",
    "icon_sha256": "613c6f7f3e38116c292a81c65505b6c68ea08db75089e5beccf8221f6f1f82e4",
    "language": null,
-   "license": null,
+   "license": "CC-BY-4.0",
    "override_sha256": "f3f063591aa4e4c1ef707d5cf9041aab2ccc43fbd1c1306449e1858983858007",
    "owner": "CompleteTech-Directories",
    "repo": "clawexplorer.ai-changelog",
@@ -25,7 +25,7 @@
   "missing": [],
   "outputs": {
    "README.md": {
-    "sha256": "bd5279dbb69242242a83882f55ac803f6831e6d1fa819d38c67f65b4177505e6"
+    "sha256": "ca1ecf0f3424746004c9de6409f732f22ee27254045c0f95e7e897dd15c570ad"
    },
    "assets/screenshots/homepage.png": {
     "sha256": "66182203b2c0b916375675aa8bd8f82ccf5e73a04398142e9e742696afd793a8"
@@ -44,12 +44,12 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "9b030432a28e997d20cac092b500b5df74754690ae81151aecec07f2b370951d",
+ "fingerprint": "6421a680d03f473e6c9963163ba50983dcbd73deac646787e94882fa3f796a81",
  "inputs": {
   "description": "Read summary-only public release notes and feed links for the ClawExplorer.ai events directory.",
   "icon_sha256": "613c6f7f3e38116c292a81c65505b6c68ea08db75089e5beccf8221f6f1f82e4",
   "language": null,
-  "license": null,
+  "license": "CC-BY-4.0",
   "override_sha256": "f3f063591aa4e4c1ef707d5cf9041aab2ccc43fbd1c1306449e1858983858007",
   "owner": "CompleteTech-Directories",
   "repo": "clawexplorer.ai-changelog",
@@ -92,7 +92,7 @@
      "text": "Changelog"
     }
    ],
-   "fingerprint": "9b030432a28e997d20cac092b500b5df74754690ae81151aecec07f2b370951d",
+   "fingerprint": "6421a680d03f473e6c9963163ba50983dcbd73deac646787e94882fa3f796a81",
    "icon_source": "repo",
    "px": [
     2560,
@@ -104,18 +104,18 @@
   },
   "card.svg": {
    "bytes": 30922,
-   "fingerprint": "9b030432a28e997d20cac092b500b5df74754690ae81151aecec07f2b370951d",
+   "fingerprint": "6421a680d03f473e6c9963163ba50983dcbd73deac646787e94882fa3f796a81",
    "repository_id": 1228559397,
    "sha256": "50d684332a16b042170ef17919b86c3f04212361a92ac2f66b4f710696206da4"
   }
  },
  "provenance": {
-  "fingerprint": "9b030432a28e997d20cac092b500b5df74754690ae81151aecec07f2b370951d",
+  "fingerprint": "6421a680d03f473e6c9963163ba50983dcbd73deac646787e94882fa3f796a81",
   "first_run_at": "2026-12-28T23:11:57Z",
-  "last_changed_at": "2026-12-28T23:11:57Z",
-  "last_run_at": "2026-12-28T23:11:57Z",
+  "last_changed_at": "2026-12-28T23:48:48Z",
+  "last_run_at": "2026-12-28T23:48:48Z",
   "publisher": "CompleteTech LLC",
-  "run_count": 1,
+  "run_count": 2,
   "skill": "github-showcase-skill",
   "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
   "skill_version": "1.0.0",
