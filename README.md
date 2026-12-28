@@ -14,6 +14,7 @@
 
 <!-- showcase:badges:start -->
 ![Type Workspace](https://img.shields.io/badge/type-Workspace-005ADD)
+![License CC-BY-4.0](https://img.shields.io/badge/license-CC--BY--4.0-64748B)
 <!-- showcase:badges:end -->
 
 <!-- showcase:tagline:start -->
@@ -71,6 +72,12 @@ Every private ClawExplorer.ai PR asks the maintainer whether the change should b
 - Commit diffs
 - Private repository links that require access
 - Secrets, deploy keys, server usernames, host paths, or internal logs
+
+## License
+
+Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [`LICENSE`](LICENSE).
+Copyright (c) 2026 CompleteTech LLC. CompleteTech and ClawExplorer names and logos
+are reserved.
 
 <!-- showcase:credit:start -->
 <!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
