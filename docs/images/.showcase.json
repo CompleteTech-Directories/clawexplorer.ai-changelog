@@ -1,5 +1,5 @@
 {
- "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
+ "config_sha256": "49c38d02734507c6293afc1c3f4fec704969d03c9bd1df4b1661dd924e1b857a",
  "evidence": {
   "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
   "inputs": {
@@ -44,7 +44,7 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "6421a680d03f473e6c9963163ba50983dcbd73deac646787e94882fa3f796a81",
+ "fingerprint": "82a163dc8ff42b1c0ea53ef7fd14fecd0db522cad63926f34a962795ea30c1b8",
  "inputs": {
   "description": "Read summary-only public release notes and feed links for the ClawExplorer.ai events directory.",
   "icon_sha256": "613c6f7f3e38116c292a81c65505b6c68ea08db75089e5beccf8221f6f1f82e4",
@@ -92,7 +92,7 @@
      "text": "Changelog"
     }
    ],
-   "fingerprint": "6421a680d03f473e6c9963163ba50983dcbd73deac646787e94882fa3f796a81",
+   "fingerprint": "82a163dc8ff42b1c0ea53ef7fd14fecd0db522cad63926f34a962795ea30c1b8",
    "icon_source": "repo",
    "px": [
     2560,
@@ -104,7 +104,7 @@
   },
   "card.svg": {
    "bytes": 30922,
-   "fingerprint": "6421a680d03f473e6c9963163ba50983dcbd73deac646787e94882fa3f796a81",
+   "fingerprint": "82a163dc8ff42b1c0ea53ef7fd14fecd0db522cad63926f34a962795ea30c1b8",
    "repository_id": 1228559397,
    "sha256": "50d684332a16b042170ef17919b86c3f04212361a92ac2f66b4f710696206da4"
   }
