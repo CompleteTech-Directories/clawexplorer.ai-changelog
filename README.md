@@ -28,29 +28,9 @@
 
 ## About
 
-Public, summary-only release notes for ClawExplorer.ai.
+This repository publishes selected release summaries for the ClawExplorer.ai events directory. Entries describe changes and link to public production pages. The repository contains no application source code or patch diffs.
 
 The application source repository remains private. This repository intentionally does not publish source files, patches, diffs, private workflow logs, secrets, server paths, or implementation-level code.
-
-### Public Surfaces
-
-- Live site: https://clawexplorer.ai/
-- Events RSS feed: https://clawexplorer.ai/feed.xml
-- Calendar feed: https://clawexplorer.ai/calendar.ics
-- Sitemap: https://clawexplorer.ai/sitemap.xml
-
-### Latest Screenshots
-
-| Surface | Screenshot |
-| --- | --- |
-| Homepage events directory | ![ClawExplorer.ai homepage](assets/screenshots/homepage.png) |
-| RSS feed response in browser | ![ClawExplorer.ai RSS feed](assets/screenshots/rss-feed.png) |
-
-## Usage
-
-See [CHANGELOG.md](CHANGELOG.md).
-
-## Notes
 
 ### What Gets Published Here
 
@@ -61,10 +41,6 @@ See [CHANGELOG.md](CHANGELOG.md).
 - Deploy status and run ID, without private logs
 - Live-site screenshots when useful
 
-### Update Workflow
-
-Every private ClawExplorer.ai PR asks the maintainer whether the change should be added here after merge. Only PRs explicitly marked "Yes" by the maintainer should be mirrored into this public changelog; do not infer inclusion from the PR being user-facing or publicly deployed.
-
 ### What Does Not Get Published
 
 - Source code
@@ -72,6 +48,41 @@ Every private ClawExplorer.ai PR asks the maintainer whether the change should b
 - Commit diffs
 - Private repository links that require access
 - Secrets, deploy keys, server usernames, host paths, or internal logs
+
+## Install
+
+Nothing needs to be installed to read the release notes. Open [CHANGELOG.md](CHANGELOG.md) in this repository or visit the public site at [clawexplorer.ai](https://clawexplorer.ai/).
+
+## Quick Start
+
+- [Read the release summaries](CHANGELOG.md).
+- [Browse the events directory](https://clawexplorer.ai/).
+- Open the [upcoming events RSS feed](https://clawexplorer.ai/feed.xml) or [calendar feed](https://clawexplorer.ai/calendar.ics).
+
+## Usage
+
+Each release entry is grouped by date and PR number. An entry gives a summary, the public URLs affected, reported test or validation results, and deployment status. The RSS feeds list public events in RSS 2.0 format; the calendar link is an iCalendar (`.ics`) file.
+
+| Surface | Link |
+| --- | --- |
+| Homepage events directory | [clawexplorer.ai](https://clawexplorer.ai/) |
+| Upcoming events RSS feed | [feed.xml](https://clawexplorer.ai/feed.xml) |
+| Recently added or verified events RSS feed | [new.xml](https://clawexplorer.ai/new.xml) |
+| Calendar feed | [calendar.ics](https://clawexplorer.ai/calendar.ics) |
+| Sitemap | [sitemap.xml](https://clawexplorer.ai/sitemap.xml) |
+
+### Latest Screenshots
+
+| Surface | Screenshot |
+| --- | --- |
+| Homepage events directory | [homepage screenshot](assets/screenshots/homepage.png) |
+| RSS feed response in browser | [RSS feed screenshot](assets/screenshots/rss-feed.png) |
+
+### Update Workflow
+
+Every private ClawExplorer.ai PR asks the maintainer whether the change should be added here after merge. Only PRs explicitly marked "Yes" by the maintainer should be mirrored into this public changelog; do not infer inclusion from the PR being user-facing or publicly deployed.
+
+See [CHANGELOG.md](CHANGELOG.md) for the release entries and their reported checks.
 
 ## License
 
